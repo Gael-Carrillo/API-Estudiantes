@@ -1,0 +1,10 @@
+flask
+flask-sqlalchemy
+PyMySQL
+flask-marshmallow
+marshmallow-sqlalchemy
+flask-jwt-extended
+python-dotenv
+flasgger
+flask-cors
+werkzeug
